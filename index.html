@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Converter Mata Wang Live Dunia</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #eef2f3; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .container { background: white; padding: 2.5rem; border-radius: 16px; box-shadow: 0 8px 24px rgba(0,0,0,0.1); width: 100%; max-width: 450px; }
+        h2 { text-align: center; color: #2c3e50; margin-top: 0; }
+        .input-group { margin-bottom: 1.2rem; }
+        label { display: block; margin-bottom: 0.5rem; font-weight: 600; color: #34495e; }
+        input, select { width: 100%; padding: 12px; border: 2px solid #cbd5e1; border-radius: 8px; font-size: 1rem; box-sizing: border-box; outline: none; transition: 0.3s; }
+        input:focus, select:focus { border-color: #3498db; }
+        .flex-group { display: flex; gap: 10px; }
+        .flex-group div { flex: 1; }
+        .result-box { background: #ebf5fb; border-left: 5px solid #3498db; padding: 15px; border-radius: 6px; text-align: center; font-size: 1.3rem; font-weight: bold; color: #2980b9; margin-top: 20px; min-height: 30px; }
+        button { width: 100%; padding: 14px; background: #3498db; color: white; border: none; border-radius: 8px; cursor: pointer; font-size: 1.1rem; font-weight: bold; transition: 0.3s; margin-top: 10px; }
+        button:hover { background: #2980b9; }
+        .status { text-align: center; font-size: 0.85rem; color: #7f8c8d; margin-top: 10px; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Global Currency Converter</h2>
+    
+    <div class="input-group">
+        <label>Jumlah Amaun:</label>
+        <input type="number" id="amount" placeholder="Masukkan jumlah" value="1">
+    </div>
+
+    <div class="flex-group">
+        <div class="input-group">
+            <label>Daripada (Dari):</label>
+            <select id="fromCurrency">
+                <option value="MYR" selected>MYR - Malaysian Ringgit</option>
+                <option value="USD">USD - US Dollar</option>
+                <option value="SGD">SGD - Singapore Dollar</option>
+                <option value="EUR">EUR - Euro</option>
+                <option value="GBP">GBP - British Pound</option>
+                <option value="AUD">AUD - Australian Dollar</option>
+                <option value="JPY">JPY - Japanese Yen</option>
+                <option value="IDR">IDR - Indonesian Rupiah</option>
+                <option value="THB">THB - Thai Baht</option>
+                <option value="KRW">KRW - South Korean Won</option>
+                <option value="CNY">CNY - Chinese Yuan</option>
+                <option value="INR">INR - Indian Rupee</option>
+                <option value="SAR">SAR - Saudi Riyal</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <label>Kepada (Tukar ke):</label>
+            <select id="toCurrency">
+                <option value="USD" selected>USD - US Dollar</option>
+                <option value="MYR">
